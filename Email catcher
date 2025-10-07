@@ -1,0 +1,122 @@
+import { Card, CardHeader, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { CheckCircle, Mail, Database, Brain, BarChart3, Workflow } from "lucide-react";
+import { motion } from "framer-motion";
+
+export default function OppGenieInterface() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white p-8 text-gray-800">
+      <div className="max-w-6xl mx-auto">
+        {/* Title */}
+        <motion.h1
+          className="text-4xl font-bold text-center mb-6 text-blue-700"
+          initial={{ opacity: 0, y: -30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          🌍 OppGenie – Global Sales Transformation
+        </motion.h1>
+
+        {/* Intro */}
+        <motion.p
+          className="text-center text-lg text-gray-600 max-w-3xl mx-auto mb-10"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.4 }}
+        >
+          OppGenie transforms everyday emails into actionable Salesforce opportunities, empowering sales teams globally through intelligent automation and human insight.
+        </motion.p>
+
+        {/* AI Flowchart Panel */}
+        <motion.div
+          className="bg-white rounded-2xl shadow-md p-6 mb-12 border border-blue-100"
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3 }}
+        >
+          <div className="flex items-center justify-center mb-4">
+            <Workflow className="text-blue-600 w-8 h-8 mr-2" />
+            <h2 className="text-2xl font-semibold text-blue-700">AI Workflow Overview</h2>
+          </div>
+          <div className="grid grid-cols-5 gap-2 items-center text-center text-sm text-gray-700">
+            <div className="p-3 bg-blue-50 rounded-lg shadow-sm border border-blue-100">📥 Email Inbox</div>
+            <div>➡️</div>
+            <div className="p-3 bg-green-50 rounded-lg shadow-sm border border-green-100">🤖 AI Processing<br/>NLP + Scoring Engine</div>
+            <div>➡️</div>
+            <div className="p-3 bg-yellow-50 rounded-lg shadow-sm border border-yellow-100">📊 Salesforce Sync<br/>+ Human Enrichment</div>
+            <div>➡️</div>
+            <div className="p-3 bg-purple-50 rounded-lg shadow-sm border border-purple-100 col-span-2">📈 OppGenie Dashboard<br/>Pipeline Health & Analytics</div>
+          </div>
+        </motion.div>
+
+        {/* 3 Phases */}
+        <div className="grid md:grid-cols-3 gap-6">
+          {/* Phase 1 */}
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }}>
+            <Card className="rounded-2xl shadow-lg border-blue-100 hover:shadow-xl transition">
+              <CardHeader className="flex items-center space-x-3">
+                <Mail className="text-blue-600 w-8 h-8" />
+                <h2 className="text-xl font-semibold">Phase 1: Intelligent Capture</h2>
+              </CardHeader>
+              <CardContent className="space-y-3 text-sm">
+                <p>🔹 AI scans daily emails to detect opportunity signals.</p>
+                <p>🔹 Filters out noise & prioritizes genuine leads.</p>
+                <p>🔹 Generates a weekly opportunity report with auto value estimates.</p>
+                <p>⚙️ One-click sync to Salesforce with full context.</p>
+                <Button className="w-full mt-2 bg-blue-600 text-white">View Captured Leads</Button>
+              </CardContent>
+            </Card>
+          </motion.div>
+
+          {/* Phase 2 */}
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}>
+            <Card className="rounded-2xl shadow-lg border-green-100 hover:shadow-xl transition">
+              <CardHeader className="flex items-center space-x-3">
+                <Brain className="text-green-600 w-8 h-8" />
+                <h2 className="text-xl font-semibold">Phase 2: Enrichment with Human Insight</h2>
+              </CardHeader>
+              <CardContent className="space-y-3 text-sm">
+                <p>🔹 AI pre-fills opportunity details like product line & value.</p>
+                <p>🔹 Salesperson adds local context, pricing & delivery timelines.</p>
+                <p>🔹 Updates done weekly or monthly without admin overload.</p>
+                <p>🧠 AI learns from every edit for better predictions.</p>
+                <Button className="w-full mt-2 bg-green-600 text-white">Enrich Opportunities</Button>
+              </CardContent>
+            </Card>
+          </motion.div>
+
+          {/* Phase 3 */}
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.7 }}>
+            <Card className="rounded-2xl shadow-lg border-purple-100 hover:shadow-xl transition">
+              <CardHeader className="flex items-center space-x-3">
+                <BarChart3 className="text-purple-600 w-8 h-8" />
+                <h2 className="text-xl font-semibold">Phase 3: Continuous Optimization</h2>
+              </CardHeader>
+              <CardContent className="space-y-3 text-sm">
+                <p>🔹 Weekly prompts keep the pipeline active & relevant.</p>
+                <p>🔹 Simple Yes/No updates clear stale deals automatically.</p>
+                <p>🔹 AI-driven dashboard shows real-time health & accuracy.</p>
+                <p>📈 Leaders see a true picture of business momentum.</p>
+                <Button className="w-full mt-2 bg-purple-600 text-white">View Pipeline Health</Button>
+              </CardContent>
+            </Card>
+          </motion.div>
+        </div>
+
+        {/* Footer Section */}
+        <motion.div
+          className="mt-16 text-center max-w-4xl mx-auto"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1 }}
+        >
+          <h2 className="text-2xl font-semibold text-gray-800 mb-4">✨ The Global Impact</h2>
+          <p className="text-gray-600 text-base">
+            OppGenie doesn’t replace humans—it empowers them. From India to Denmark, every salesperson gains the power to capture, enrich, and sustain a living, accurate Salesforce pipeline. Together, these three phases build the foundation for our <span className="font-semibold text-blue-700">Leap 2030 Vision</span>.
+          </p>
+          <Button className="mt-6 bg-blue-700 text-white">Launch OppGenie Dashboard</Button>
+        </motion.div>
+      </div>
+    </div>
+  );
+}
